@@ -1,0 +1,6 @@
+{
+  "name": "AI SaaS Factory",
+  "description": "Plataforma de desenvolvimento de software baseada em IA com core reutilizável, contendo a interface inicial moderna do Ticket100.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
